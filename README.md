@@ -24,10 +24,45 @@ and understand `sources.list` safety.
 Open `index.html` in any browser. No build, no dependencies.
 
 ## Test
-`node test.js` — 97 checks.
+`node test.js` — 106 checks.
 
 ## Contributing
 Ask first — see `CONTRIBUTING.md`. Pull request only, at least one approval
 from Joel (@mrj101-dotcom), Joel merges. See `CODEOWNERS`.
 
 Suggested price: US$19.
+
+## New specifications v1000.0
+
+Upgraded locally to the Xgo new specifications (28 Dec 2026): v1000.0
+label visible in-app, left-hand scrolling icon rail with every button
+working (active page marked for assistive tech), phone-first layout
+with everything in line and no horizontal overflow at 390px, dark
+terminal design, honest demo limits in-app and below, and
+local/offline-first privacy — no network calls, your data stays on
+this device.
+
+### How to use
+
+1. Open `index.html` in any browser (phone-first; use the left-hand scrolling icon rail to move between pages).
+2. Run the simulated apt log and read the guide to what each log line means.
+3. Search the demo package catalogue and open a package for its safety note.
+4. Tick the safe-update checklist, read the sources.list explainer, try the quiz, then print the report.
+
+### Honest limits
+
+Demo only — no real downloads, no shell commands, no network calls, no system access. Every package, version and log line is labelled demo data, not a live repository. Not affiliated with Kali Linux, Debian or any distro; check your distro's official package pages for real information.
+
+### Guide and promo
+
+In the GitHub package, see the step-by-step guide picture
+`guide.png` and the short promo video `promo.mp4` — they show what
+this package does before you open it.
+
+### Permission rules and licence
+
+Ask first: open an issue and get permission before coding on this
+project. Pull request only — no direct pushes — with at least one
+approval, and moelzy merges. All Rights Reserved © 2026 Joel
+Garland / Xgo — do not copy, redistribute or use commercially
+without permission (see `LICENSE`).

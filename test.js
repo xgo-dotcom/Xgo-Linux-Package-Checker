@@ -4,7 +4,7 @@ const html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
 const readme=fs.readFileSync(path.join(__dirname,'README.md'),'utf8');
 let pass=0,fail=0;
 function t(name,cond){if(cond){pass++}else{fail++;console.log('FAIL:',name)}}
-// 97 checks
+// 106 checks
 const must=[
 'Xgo Linux Package Checker','v1000.0','© 2026 Joel Garland / Xgo','All Rights Reserved',
 'NO REAL DOWNLOADS','no real downloads','no shell','no network','demo data','Demo only',
@@ -26,12 +26,21 @@ t('no fetch(',!html.includes('fetch('));
 t('no XMLHttpRequest',!html.includes('XMLHttpRequest'));
 t('no eval',!html.includes('eval('));
 t('readme price',readme.includes('US$19'));
-t('readme test count',readme.includes('97 checks'));
+t('readme test count',readme.includes('106 checks'));
 t('license exists',fs.existsSync(path.join(__dirname,'LICENSE')));
 t('codeowners',fs.readFileSync(path.join(__dirname,'CODEOWNERS'),'utf8').includes('@mrj101-dotcom'));
 t('contributing ask-first',fs.readFileSync(path.join(__dirname,'CONTRIBUTING.md'),'utf8').toLowerCase().includes('permission'));
 t('8 pages',(html.match(/class="page"/g)||[]).length===8);
 t('14 packages',(html.match(/\{n:"/g)||[]).length===14);
 t('8 checks items',(html.match(/\["(Official|Signatures|Read|Backup|One|Update|Remove|Check)/g)||[]).length===8);
+t('spec v1000 privacy note',html.includes('Local/offline-first privacy'));
+t('spec data stays on device',html.includes('data stays on this device'));
+t('spec no-overflow guard',html.includes('overflow-x:hidden')&&html.includes('max-width:100%'));
+t('spec focus visible',html.includes(':focus-visible'));
+t('spec reduced motion',html.includes('prefers-reduced-motion'));
+t('spec aria-current rail',html.includes('aria-current'));
+t('spec README section',readme.includes('## New specifications v1000.0'));
+t('spec README guide+promo',readme.includes('guide.png')&&readme.includes('promo.mp4'));
+t('spec README permission rules',readme.includes('moelzy merges')&&readme.includes('All Rights Reserved'));
 console.log(pass+'/'+(pass+fail)+' tests pass');
 process.exit(fail?1:0);
