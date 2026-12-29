@@ -25,7 +25,7 @@ must.forEach((s,i)=>t('contains '+s,html.includes(s)));
 t('no fetch(',!html.includes('fetch('));
 t('no XMLHttpRequest',!html.includes('XMLHttpRequest'));
 t('no eval',!html.includes('eval('));
-t('readme price',readme.includes('US$19'));
+t('readme price',readme.includes('A$20/month'));
 t('readme test count',readme.includes('106 checks'));
 t('license exists',fs.existsSync(path.join(__dirname,'LICENSE')));
 t('codeowners',fs.readFileSync(path.join(__dirname,'CODEOWNERS'),'utf8').includes('@mrj101-dotcom'));
